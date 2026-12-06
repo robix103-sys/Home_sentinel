@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icona: casetta con fulmine -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1E3A5F" android:pathData="M8,8h92v92h-92z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M54,22 L86,50 L78,50 L78,84 L30,84 L30,50 L22,50 Z" />
+    <path android:fillColor="#F2B705" android:pathData="M58,44 L44,64 L53,64 L49,78 L64,57 L55,57 Z" />
+</vector>
